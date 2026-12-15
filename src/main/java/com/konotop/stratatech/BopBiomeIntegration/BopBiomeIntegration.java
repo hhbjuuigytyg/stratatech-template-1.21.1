@@ -72,7 +72,7 @@ public final class BopBiomeIntegration {
                             // Возвышенности — пихтовые леса на холодных склонах
                             new Placement(BiomeEnums.Layer.HIGHLANDS, -16f, -4f, 130f, 320f, 0.5f),
                             // Край ледникового щита — переходная зона перед сплошными ледниками
-                            new Placement(BiomeEnums.Layer.ICE_SHEET_EDGE, -18f, -5f, 100f, 260f, 0.45f)
+                            new Placement(BiomeEnums.Layer.ICE_SHEET_EDGE, -18f, -9f, 100f, 260f, 0.45f)
                     )
             ),
             new BiomeDef(
@@ -114,7 +114,7 @@ public final class BopBiomeIntegration {
                             // Каменистые плато — возвышенные засушливые пустоши
                             new Placement(BiomeEnums.Layer.PLATEAU, -8f, 4f, 0f, 100f, 0.65f),
                             // Пологие холмы — выветренные песчано-каменистые увалы
-                            new Placement(BiomeEnums.Layer.ROLLING_HILLS, -5f, 6f, 10f, 120f, 0.5f)
+                            new Placement(BiomeEnums.Layer.ROLLING_HILLS, -9f, 6f, 10f, 120f, 0.5f)
                     )
             ),
             new BiomeDef(
@@ -190,7 +190,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "lush_desert", "desert",
+                    "lush_desert", "plains",
                     BiomeEnums.Surface.DUNES,
                     BiomeEnums.RiverBlend.FLOODPLAIN,
                     false,
@@ -206,7 +206,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "rocky_rainforest", "jungle",
+                    "rocky_rainforest", "plains",
                     BiomeEnums.Surface.ROCKY,
                     BiomeEnums.RiverBlend.TALL_BANKED,
                     false,
@@ -222,7 +222,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "redwood_forest", "forest",
+                    "redwood_forest", "rolling_hills",
                     BiomeEnums.Surface.NORMAL,
                     BiomeEnums.RiverBlend.BANKED,
                     false,
@@ -238,7 +238,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "marsh", "swamp",
+                    "marsh", "lowlands",
                     BiomeEnums.Surface.LOWLANDS, // влажные низменные участки с тростником, камышом и высокой травой
                     BiomeEnums.RiverBlend.FLOODPLAIN, // пологие заболоченные берега и поймы у воды
                     false,
@@ -250,7 +250,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "maple_woods", "forest",
+                    "maple_woods", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // умеренный лесной грунт с листвой, папоротниками и кучами красной листвы
                     BiomeEnums.RiverBlend.BANKED, // чёткие лесные берега у рек
                     false,
@@ -261,7 +261,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "lush_savanna", "savanna",
+                    "lush_savanna", "plateau",
                     BiomeEnums.Surface.NORMAL, // травянистые участки с высокой травой, порослью и кустами роз
                     BiomeEnums.RiverBlend.FLOODPLAIN, // пологие берега рек в открытой саванне
                     false,
@@ -272,7 +272,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "mediterranean_forest", "forest",
+                    "mediterranean_forest", "rolling_hills",
                     BiomeEnums.Surface.ROCKY, // каменистые участки с кальцитовыми дисками, кустарниками и средиземноморскими деревьями
                     BiomeEnums.RiverBlend.BANKED, // умеренные берега с каменистыми переходами
                     false,
@@ -283,7 +283,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "moor", "swamp",
+                    "moor", "lowlands",
                     BiomeEnums.Surface.LOWLANDS, // сырые вересково-болотные участки с кустарниками, цветами и высокой травой
                     BiomeEnums.RiverBlend.FLOODPLAIN, // пологие влажные берега и отмели
                     false,
@@ -294,29 +294,29 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "muskeg", "forest",
+                    "muskeg", "rolling_hills",
                     BiomeEnums.Surface.ICE_SHEET_EDGE,
                     BiomeEnums.RiverBlend.FLOODPLAIN,
                     false,
                     List.of(
                             // Низины и грязевые отмели — холодное заболоченное редколесье
-                            new Placement(BiomeEnums.Layer.HILLS, 2f, -5f, 100f, 300f, 0.7f),
-                            new Placement(BiomeEnums.Layer.ICE_SHEET, 6f, -18f, 90f, 260f, 0.55f)
+                            new Placement(BiomeEnums.Layer.HILLS, -9f, 2f, 100f, 300f, 0.7f),
+                            new Placement(BiomeEnums.Layer.ICE_SHEET, -18f, 6f, 90f, 260f, 0.55f)
                     )
             ),
             new BiomeDef(
-                    "mystic_grove", "forest",
+                    "mystic_grove", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // сказочный лес с гортензиями, клевером, сиренью и гигантскими грибами
                     BiomeEnums.RiverBlend.FLOODPLAIN, // мягкие берега у лесных ручьёв и водоёмов
                     false,
                     List.of(
                             // Холмы и равнины — уютные лесные поляны и склоны
-                            new Placement(BiomeEnums.Layer.HILLS, 5f, 20f, 100f, 280f, 0.65f),
-                            new Placement(BiomeEnums.Layer.PLAINS, 6f, 22f, 110f, 300f, 0.5f)
+                            new Placement(BiomeEnums.Layer.HILLS, 6f, 20f, 120f, 300f, 0.7f),
+                            new Placement(BiomeEnums.Layer.PLAINS, 8f, 22f, 110f, 280f, 0.55f)
                     )
             ),
             new BiomeDef(
-                    "old_growth_dead_forest", "forest",
+                    "old_growth_dead_forest", "rolling_hills",
                     BiomeEnums.Surface.ROCKY, // сухой каменистый лес с мёртвыми деревьями, сухостоем и редкой травой
                     BiomeEnums.RiverBlend.BANKED, // чёткие берега без пышной растительности
                     false,
@@ -327,7 +327,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "old_growth_woodland", "forest",
+                    "old_growth_woodland", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // густое лесное редколесье с упавшими брёвнами, кустами роз и высокой травой
                     BiomeEnums.RiverBlend.BANKED, // естественные лесные берега у рек
                     false,
@@ -338,7 +338,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "ominous_woods", "forest",
+                    "ominous_woods", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // мрачный лес с мёртвой травой, грибами и иллюзионерами
                     BiomeEnums.RiverBlend.BANKED, // крутые или тенистые берега в тёмном лесу
                     false,
@@ -349,7 +349,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "orchard", "forest",
+                    "orchard", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // плодовый сад с клевером, кустами роз, цветами и травой
                     BiomeEnums.RiverBlend.FLOODPLAIN, // пологие берега у садовых водоёмов
                     false,
@@ -404,7 +404,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "pumpkin_patch", "forest",
+                    "pumpkin_patch", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // осенние заросли с тыквами, гигантскими тыквами, поганкам и оранжевой листвой
                     BiomeEnums.RiverBlend.FLOODPLAIN, // плавные берега у небольших водоёмов и тростника
                     false,
@@ -415,7 +415,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "rainforest", "jungle",
+                    "rainforest", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // влажный тропический лес с папоротниками, лианами-дриплефами, кувшинками и попугаями
                     BiomeEnums.RiverBlend.FLOODPLAIN, // влажные берега и протоки в тропическом лесу
                     false,
@@ -437,7 +437,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "scrubland", "savanna",
+                    "scrubland", "plateau",
                     BiomeEnums.Surface.ROCKY, // жаркие кустарниковые заросли с термитниками, сухой травой и броненосцами
                     BiomeEnums.RiverBlend.BANKED, // берега в засушливом кустарниковом биоме
                     false,
@@ -448,7 +448,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "seasonal_forest", "forest",
+                    "seasonal_forest", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // сезонный лес с опавшей красной, оранжевой и жёлтой листвой и грибами
                     BiomeEnums.RiverBlend.BANKED, // лесные берега у рек
                     false,
@@ -470,39 +470,39 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "snowblossom_grove", "forest",
+                    "snowblossom_grove", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // морозная цветущая роща с лесным валуном, цветами, кроликами и лисами
                     BiomeEnums.RiverBlend.BANKED, // берега в холодной роще
                     false,
                     List.of(
                             // Холмы и равнины — холодные склоны и поляны цветущей рощи
-                            new Placement(BiomeEnums.Layer.HILLS, -5f, -8f, 100f, 280f, 0.65f),
+                            new Placement(BiomeEnums.Layer.HILLS, -9f, -3f, 100f, 280f, 0.65f),
                             new Placement(BiomeEnums.Layer.PLAINS, -6f, -2f, 110f, 300f, 0.5f)
                     )
             ),
             new BiomeDef(
-                    "snowy_coniferous_forest", "forest",
+                    "snowy_coniferous_forest", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // снежный хвойный лес с папоротниками, ягодами, цветами и северной фауной
                     BiomeEnums.RiverBlend.BANKED, // берега в хвойном лесу
                     false,
                     List.of(
                             // Холмы и нагорья — холодные хвойные склоны и возвышенности
-                            new Placement(BiomeEnums.Layer.HILLS, 2f, -6f, 100f, 280f, 0.7f),
+                            new Placement(BiomeEnums.Layer.HILLS, -12f, -2f, 100f, 280f, 0.7f),
                             new Placement(BiomeEnums.Layer.HIGHLANDS, -15f, 0f, 150f, 360f, 0.5f)
                     )
             ),
             new BiomeDef(
-                    "snowy_fir_clearing", "forest",
+                    "snowy_fir_clearing", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // снежная пихтовая поляна с упавшими брёвнами пихты, папоротниками и ягодами
                     BiomeEnums.RiverBlend.FLOODPLAIN, // пологие берега на лесной поляне
                     false,
                     List.of(
                             // Равнины и катящиеся холмы — открытые лесные поляны и невысокие склоны
                             new Placement(BiomeEnums.Layer.PLAINS, -6f, 0f, 110f, 300f, 0.7f),
-                            new Placement(BiomeEnums.Layer.ROLLING_HILLS, 5f, -18f, 95f, 260f, 0.5f)
+                            new Placement(BiomeEnums.Layer.ROLLING_HILLS, -18f, -9f, 95f, 260f, 0.5f)
                     )
             ),new BiomeDef(
-                    "spider_nest", "forest",
+                    "spider_nest", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // лесисто-луговые участки, опутанные паутиной, коконами и яйцами пауков
                     BiomeEnums.RiverBlend.BANKED, // берега у рек и ручьёв с паутиной и пещерными пауками
                     false,
@@ -513,7 +513,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "tropics", "jungle",
+                    "tropics", "plains",
                     BiomeEnums.Surface.NORMAL, // тропические берега и заросли с бамбуком, гортензиями, цветами и морской фауной
                     BiomeEnums.RiverBlend.FLOODPLAIN, // пологие влажные берега и прибрежные отмели
                     false,
@@ -535,7 +535,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "volcanic_plains", "volcanic",
+                    "volcanic_plains", "mountains",
                     BiomeEnums.Surface.VOLCANIC_SOIL, // вулканические равнины с чёрным песком, мхом, лавовыми источниками и травой
                     BiomeEnums.RiverBlend.BANKED, // чёткие берега на вулканическом грунте
                     false,
@@ -546,7 +546,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "volcano", "volcanic",
+                    "volcano", "mountains",
                     BiomeEnums.Surface.SHIELD_VOLCANO_ACTIVE, // активный вулкан с лавовыми озёрами, магмой, базальтом и пеплом
                     BiomeEnums.RiverBlend.TALL_CANYON, // крутые склоны и расщелины вокруг вулкана
                     false,
@@ -557,7 +557,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "wasteland", "wasteland",
+                    "wasteland", "badlands",
                     BiomeEnums.Surface.ROCKY, // выжженные пустоши с мицелиевыми частицами, редкой травой и кадаврами
                     BiomeEnums.RiverBlend.BANKED, // сухие обрывистые берега в пустоши
                     false,
@@ -568,7 +568,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "wasteland_steppe", "wasteland",
+                    "wasteland_steppe", "badlands",
                     BiomeEnums.Surface.ROCKY, // сухая степь с мёртвой и пустынной травой на фоне пустошей
                     BiomeEnums.RiverBlend.FLOODPLAIN, // пологие переходы в степной части
                     false,
@@ -579,7 +579,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "wetland", "swamp",
+                    "wetland", "lowlands",
                     BiomeEnums.Surface.LOWLANDS, // заболоченные низины с грязью, камышом, кувшинками, тростником и лягушками
                     BiomeEnums.RiverBlend.FLOODPLAIN, // пологие водно-болотные берега и поймы
                     false,
@@ -601,7 +601,7 @@ public final class BopBiomeIntegration {
                     )
             ),
             new BiomeDef(
-                    "woodland", "forest",
+                    "woodland", "rolling_hills",
                     BiomeEnums.Surface.NORMAL, // лесистые участки с упавшими брёвнами, кустами роз, цветами и травой
                     BiomeEnums.RiverBlend.BANKED, // естественные берега у рек в лесу
                     false,

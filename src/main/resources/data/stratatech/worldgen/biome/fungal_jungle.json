@@ -1,0 +1,74 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.9,
+  "downfall": 0.9,
+  "effects": {
+    "fog_color": 14806371,
+    "foliage_color": 14738722,
+    "grass_color": 13428005,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "music": {
+      "max_delay": 24000,
+      "min_delay": 12000,
+      "replace_current_music": false,
+      "sound": "minecraft:music.overworld.jungle"
+    },
+    "sky_color": 6479082,
+    "water_color": 4185956,
+    "water_fog_color": 274200
+  },
+  "carvers": {
+    "air": [
+      "tfc:cave",
+      "tfc:deep_cave",
+      "tfc:canyon"
+    ],
+    "liquid": []
+  },
+  "features": [
+    "#tfc:in_biome/erosion",
+    "#tfc:in_biome/all_lakes",
+    [],
+    "#tfc:in_biome/underground_structures",
+    "#tfc:in_biome/surface_structures",
+    "#tfc:in_biome/strongholds",
+    "#tfc:in_biome/veins",
+    "#tfc:in_biome/underground_decoration",
+    [],
+    [
+      "minecraft:glow_lichen",
+      "biomesoplenty:trees_fungal_jungle",
+      "biomesoplenty:huge_toadstool",
+      "biomesoplenty:small_toadstool",
+      "biomesoplenty:toadstool_extra",
+      "biomesoplenty:dripstone_splatter",
+      "biomesoplenty:mycelium_splatter",
+      "biomesoplenty:patch_sprouts_5",
+      "biomesoplenty:patch_grass_12",
+      "biomesoplenty:patch_tall_grass_12"
+    ],
+    "#tfc:in_biome/top_layer_modification"
+  ],
+  "spawners": {
+    "monster": [
+      { "type": "minecraft:spider", "weight": 100, "minCount": 4, "maxCount": 4 },
+      { "type": "minecraft:zombie", "weight": 95, "minCount": 4, "maxCount": 4 },
+      { "type": "minecraft:skeleton", "weight": 100, "minCount": 4, "maxCount": 4 },
+      { "type": "minecraft:creeper", "weight": 100, "minCount": 4, "maxCount": 4 },
+      { "type": "minecraft:slime", "weight": 100, "minCount": 4, "maxCount": 4 }
+    ],
+    "ambient": [
+      { "type": "minecraft:bat", "weight": 10, "minCount": 8, "maxCount": 8 }
+    ],
+    "creature": [
+      { "type": "tfc:frog", "weight": 1, "minCount": 2, "maxCount": 4 }
+    ]
+  },
+  "creature_spawn_probability": 0.1,
+  "spawn_costs": {}
+}
