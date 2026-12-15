@@ -42,11 +42,11 @@
     [],
     [
       "minecraft:glow_lichen",
-      "biomesoplenty:trees_dryland",
       "biomesoplenty:patch_bush_1",
       "biomesoplenty:patch_grass_6",
       "biomesoplenty:patch_dead_bush_4",
-      "biomesoplenty:patch_tiny_cactus"
+      "biomesoplenty:patch_tiny_cactus",
+      "biomesoplenty:trees_dryland"
     ],
     "#tfc:in_biome/top_layer_modification"
   ],

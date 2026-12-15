@@ -42,10 +42,21 @@
     [],
     [
       "minecraft:glow_lichen",
-      "biomesoplenty:trees_auroral_garden",
       "biomesoplenty:flower_violet",
       "biomesoplenty:patch_icy_iris",
-      "biomesoplenty:patch_grass_12"
+      "biomesoplenty:patch_grass_12",
+      "biomesoplenty:trees_auroral_garden",
+      "tfc:plant/snowberry_bush",
+      "tfc:plant/cloudberry_bush",
+      "tfc:plant/bunchberry_bush",
+      "tfc:plant/wintergreen_berry_bush",
+      "tfc:plant/cranberry_bush",
+      "tfc:plant/pulsatilla",
+      "tfc:plant/primrose",
+      "tfc:plant/trillium",
+      "tfc:plant/lady_fern",
+      "tfc:plant/ostrich_fern",
+      "tfc:plant/licorice_fern"
     ],
     "#tfc:in_biome/top_layer_modification"
   ],

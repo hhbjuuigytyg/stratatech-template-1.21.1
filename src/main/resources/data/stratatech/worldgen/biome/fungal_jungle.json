@@ -42,7 +42,6 @@
     [],
     [
       "minecraft:glow_lichen",
-      "biomesoplenty:trees_fungal_jungle",
       "biomesoplenty:huge_toadstool",
       "biomesoplenty:small_toadstool",
       "biomesoplenty:toadstool_extra",
@@ -50,7 +49,8 @@
       "biomesoplenty:mycelium_splatter",
       "biomesoplenty:patch_sprouts_5",
       "biomesoplenty:patch_grass_12",
-      "biomesoplenty:patch_tall_grass_12"
+      "biomesoplenty:patch_tall_grass_12",
+      "biomesoplenty:trees_fungal_jungle"
     ],
     "#tfc:in_biome/top_layer_modification"
   ],

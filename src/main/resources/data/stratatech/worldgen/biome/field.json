@@ -45,11 +45,11 @@
       "biomesoplenty:rose_bush_normal",
       "biomesoplenty:sunflower",
       "biomesoplenty:flower_field",
-      "biomesoplenty:trees_field",
       "biomesoplenty:patch_tall_white_lavender",
       "biomesoplenty:patch_sprouts_10",
       "biomesoplenty:flower_wildflower",
-      "biomesoplenty:patch_grass_6"
+      "biomesoplenty:patch_grass_6",
+      "biomesoplenty:trees_field"
     ],
     "#tfc:in_biome/top_layer_modification"
   ],

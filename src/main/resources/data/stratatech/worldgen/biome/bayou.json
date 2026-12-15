@@ -42,18 +42,12 @@
     [],
     [
       "minecraft:glow_lichen",
-      "biomesoplenty:trees_bayou",
       "biomesoplenty:patch_cattail_normal",
       "biomesoplenty:patch_fern_8",
       "biomesoplenty:patch_large_fern_normal",
       "biomesoplenty:patch_lily_pad_10",
       "biomesoplenty:patch_grass_12",
-      "tfc:plant/cattail",
-      "tfc:plant/pickerelweed",
-      "tfc:plant/duckweed",
-      "tfc:plant/lady_fern",
-      "tfc:plant/ostrich_fern",
-      "tfc:plant/cranberry_bush"
+      "biomesoplenty:trees_bayou"
     ],
     "#tfc:in_biome/top_layer_modification"
   ],

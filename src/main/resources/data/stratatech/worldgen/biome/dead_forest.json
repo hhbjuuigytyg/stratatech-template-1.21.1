@@ -36,8 +36,8 @@
     [],
     [
       "minecraft:glow_lichen",
-      "biomesoplenty:trees_dead_forest",
-      "biomesoplenty:patch_grass_3"
+      "biomesoplenty:patch_grass_3",
+      "biomesoplenty:trees_dead_forest"
     ],
     "#tfc:in_biome/top_layer_modification"
   ],
