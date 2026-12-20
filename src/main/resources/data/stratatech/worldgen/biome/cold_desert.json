@@ -38,7 +38,17 @@
     [],
     [
       "minecraft:glow_lichen",
-      "biomesoplenty:wasteland_grass_1"
+      "biomesoplenty:wasteland_grass_1",
+      "tfc:plant/marigold_patch",
+      "tfc:plant/butterfly_milkweed_patch",
+      "tfc:plant/cobblestone_lichen_patch",
+      "tfc:plant/dead_bush_patch",
+      "tfc:plant/pulsatilla_patch",
+      "tfc:plant/sagebrush_patch",
+      "tfc:plant/yucca_patch",
+      "tfc:plant/ramunda_patch",
+      "tfc:plant/prickly_pear_patch",
+      "tfc:plant/dry_grass_patch"
     ],
     "#tfc:in_biome/top_layer_modification"
   ],

@@ -46,6 +46,16 @@
       "biomesoplenty:patch_grass_6",
       "biomesoplenty:patch_dead_bush_4",
       "biomesoplenty:patch_tiny_cactus",
+      "tfc:plant/saguaro_patch",
+      "tfc:plant/dead_bush_patch",
+      "tfc:plant/desert_flame_patch",
+      "tfc:plant/kangaroo_paw_patch",
+      "tfc:plant/maiden_pink_patch",
+      "tfc:plant/switchgrass_patch",
+      "tfc:plant/yucca_patch",
+      "tfc:plant/prickly_pear_patch",
+      "tfc:plant/dry_grass_patch",
+      "tfc:plant/silken_pincushion_cactus_patch",
       "biomesoplenty:trees_dryland"
     ],
     "#tfc:in_biome/top_layer_modification"
