@@ -1,9 +1,21 @@
 {
-  "replace": false,
-  "values": [
-    "biomesoplenty:pine_log",
-    "biomesoplenty:pine_wood",
-    "biomesoplenty:stripped_pine_log",
-    "biomesoplenty:stripped_pine_wood"
-  ]
+    "replace":  false,
+    "values":  [
+                   {
+                       "id":  "biomesoplenty:pine_log",
+                       "required":  false
+                   },
+                   {
+                       "id":  "biomesoplenty:pine_wood",
+                       "required":  false
+                   },
+                   {
+                       "id":  "biomesoplenty:stripped_pine_log",
+                       "required":  false
+                   },
+                   {
+                       "id":  "biomesoplenty:stripped_pine_wood",
+                       "required":  false
+                   }
+               ]
 }

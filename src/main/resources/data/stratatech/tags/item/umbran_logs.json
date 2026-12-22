@@ -1,9 +1,21 @@
 {
-  "replace": false,
-  "values": [
-    "biomesoplenty:umbran_log",
-    "biomesoplenty:umbran_wood",
-    "biomesoplenty:stripped_umbran_log",
-    "biomesoplenty:stripped_umbran_wood"
-  ]
+    "replace":  false,
+    "values":  [
+                   {
+                       "id":  "biomesoplenty:umbran_log",
+                       "required":  false
+                   },
+                   {
+                       "id":  "biomesoplenty:umbran_wood",
+                       "required":  false
+                   },
+                   {
+                       "id":  "biomesoplenty:stripped_umbran_log",
+                       "required":  false
+                   },
+                   {
+                       "id":  "biomesoplenty:stripped_umbran_wood",
+                       "required":  false
+                   }
+               ]
 }

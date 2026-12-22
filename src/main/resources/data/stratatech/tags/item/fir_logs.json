@@ -1,9 +1,21 @@
 {
-  "replace": false,
-  "values": [
-    "biomesoplenty:fir_log",
-    "biomesoplenty:fir_wood",
-    "biomesoplenty:stripped_fir_log",
-    "biomesoplenty:stripped_fir_wood"
-  ]
+    "replace":  false,
+    "values":  [
+                   {
+                       "id":  "biomesoplenty:fir_log",
+                       "required":  false
+                   },
+                   {
+                       "id":  "biomesoplenty:fir_wood",
+                       "required":  false
+                   },
+                   {
+                       "id":  "biomesoplenty:stripped_fir_log",
+                       "required":  false
+                   },
+                   {
+                       "id":  "biomesoplenty:stripped_fir_wood",
+                       "required":  false
+                   }
+               ]
 }
